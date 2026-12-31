@@ -1,7 +1,7 @@
 /* 由 website/build.py 生成 —— 请勿手改；数据只读快照，含 SHA-256 指纹 */
 window.__SITE_DATA__ = {
   "schema": "website-data-snapshot v2",
-  "built_at": "2026-11-02T06:07:07 +08:00",
+  "built_at": "2027-01-01T00:49:40 +08:00",
   "sources": {
     "results_glob": "rl_train/results/*_results.json",
     "milestones": "项目分工与协同计划.md §0",
@@ -4048,7 +4048,7 @@ window.__SITE_DATA__ = {
       "need": "训练视频 / 截图",
       "usage": "成果展示页\"后续接入训练视频\"位",
       "target": "A/B 轨道",
-      "status": "🔄 G4 已解锁（E 裁决 2026-08-30 09:55）：B 轨可按 `verification/g4_gate_takeoff_hard_jsbsim_ppo_takeoff_hard_v20260830T091717.json`（PASS 15/15，净漂移 1.3–12.3m）的 seed_42 ep0 回放录屏。F4 待 B 轨交付 mp4 后接入成果展示区（附 G4 判定 JSON 路径）；录屏未到前网站不占位、不造数",
+      "status": "🔄 2026-11-26 闸门口径更新：按收紧后的 G4 回放闸门（航向漂移 ≤30°）重判，验收代表起飞轨迹 takeoff_hard_v…T091717 的 15 回合全部不放行，闸门记录改判 FAIL(quality)；08-30 的 PASS 15/15 为旧口径。起飞类带版本戳轨迹均无放行回合，8/29 初版 takeoff_hard 有 6 个放行回合；FlightGear 三维画面已改用悬停/降落放行回合出图（13 张截图）；训练视频 mp4 仍待 B 轨交付，接入时须附 G4 判定 JSON 路径，未到前不占位、不造数",
       "state": "partial"
     }
   ],
