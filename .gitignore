@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+*.log
+!rl_train/logs_curves/*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+_fix/
+_parts*/
+prof*/
+_chk*
+_v*
+_commitmsg.txt
+
+# 运行日志与旧版证据站不随开源仓库发布（2026-12-31 复扫后明确）
+cockpit/*.log
+website/legacy-evidence-server/
