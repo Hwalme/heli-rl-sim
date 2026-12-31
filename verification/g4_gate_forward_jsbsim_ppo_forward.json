@@ -1,0 +1,8 @@
+{
+  "file": "rl_train\\results\\jsbsim_ppo_forward_trajectory.json",
+  "task": "forward",
+  "verdict": "FAIL(quality)",
+  "n_total": 15,
+  "n_success": 11,
+  "replayable": []
+}

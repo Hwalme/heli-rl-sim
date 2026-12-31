@@ -1,0 +1,25 @@
+{
+  "file": "rl_train\\results\\jsbsim_ppo_heli_hover_300000_steps_trajectory.json",
+  "task": "default",
+  "verdict": "PASS",
+  "n_total": 3,
+  "n_success": 1,
+  "replayable": [
+    [
+      "seed_42",
+      2,
+      {
+        "net_drift_m": 6.4,
+        "path_len_m": 45.2,
+        "heading_drift_deg": 0.0,
+        "max_alt_m": 0.0,
+        "end_alt_m": 0.0,
+        "max_hs_mps": 0.0,
+        "end_vz_mps": 0.0,
+        "end_hs_mps": 0.0,
+        "duration_s": 20.0,
+        "position_source": "truth"
+      }
+    ]
+  ]
+}

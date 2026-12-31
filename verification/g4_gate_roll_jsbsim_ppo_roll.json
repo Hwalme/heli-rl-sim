@@ -1,0 +1,89 @@
+{
+  "file": "rl_train\\results\\jsbsim_ppo_roll_trajectory.json",
+  "task": "roll",
+  "verdict": "PASS",
+  "n_total": 15,
+  "n_success": 15,
+  "replayable": [
+    [
+      "seed_42",
+      1,
+      {
+        "net_drift_m": 38.3,
+        "path_len_m": 53.4,
+        "heading_drift_deg": 127.8,
+        "max_alt_m": 20.1,
+        "end_alt_m": 17.2,
+        "max_hs_mps": 12.18,
+        "end_vz_mps": 0.26,
+        "end_hs_mps": 12.18,
+        "duration_s": 8.0,
+        "position_source": "dead_reckoning"
+      }
+    ],
+    [
+      "seed_123",
+      1,
+      {
+        "net_drift_m": 39.4,
+        "path_len_m": 50.4,
+        "heading_drift_deg": 117.2,
+        "max_alt_m": 19.7,
+        "end_alt_m": 15.7,
+        "max_hs_mps": 10.02,
+        "end_vz_mps": 0.04,
+        "end_hs_mps": 10.02,
+        "duration_s": 8.0,
+        "position_source": "dead_reckoning"
+      }
+    ],
+    [
+      "seed_7",
+      1,
+      {
+        "net_drift_m": 42.8,
+        "path_len_m": 54.7,
+        "heading_drift_deg": 117.8,
+        "max_alt_m": 19.7,
+        "end_alt_m": 16.3,
+        "max_hs_mps": 10.87,
+        "end_vz_mps": 0.2,
+        "end_hs_mps": 10.87,
+        "duration_s": 8.0,
+        "position_source": "dead_reckoning"
+      }
+    ],
+    [
+      "seed_0",
+      1,
+      {
+        "net_drift_m": 46.1,
+        "path_len_m": 57.3,
+        "heading_drift_deg": 115.7,
+        "max_alt_m": 19.7,
+        "end_alt_m": 16.5,
+        "max_hs_mps": 10.84,
+        "end_vz_mps": 0.23,
+        "end_hs_mps": 10.84,
+        "duration_s": 8.0,
+        "position_source": "dead_reckoning"
+      }
+    ],
+    [
+      "seed_99",
+      1,
+      {
+        "net_drift_m": 48.3,
+        "path_len_m": 60.1,
+        "heading_drift_deg": 117.5,
+        "max_alt_m": 19.6,
+        "end_alt_m": 17.1,
+        "max_hs_mps": 11.37,
+        "end_vz_mps": 0.35,
+        "end_hs_mps": 11.37,
+        "duration_s": 8.0,
+        "position_source": "dead_reckoning"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "file": "rl_train\\results\\jsbsim_ppo_heli_hover_arm_trajectory.json",
+  "task": "default",
+  "verdict": "PASS",
+  "n_total": 15,
+  "n_success": 3,
+  "replayable": [
+    [
+      "seed_123",
+      0,
+      {
+        "net_drift_m": 13.5,
+        "path_len_m": 32.9,
+        "heading_drift_deg": 0.0,
+        "max_alt_m": 0.0,
+        "end_alt_m": 0.0,
+        "max_hs_mps": 0.0,
+        "end_vz_mps": 0.0,
+        "end_hs_mps": 0.0,
+        "duration_s": 20.0,
+        "position_source": "truth"
+      }
+    ],
+    [
+      "seed_0",
+      0,
+      {
+        "net_drift_m": 13.0,
+        "path_len_m": 32.3,
+        "heading_drift_deg": 0.0,
+        "max_alt_m": 0.0,
+        "end_alt_m": 0.0,
+        "max_hs_mps": 0.0,
+        "end_vz_mps": 0.0,
+        "end_hs_mps": 0.0,
+        "duration_s": 20.0,
+        "position_source": "truth"
+      }
+    ],
+    [
+      "seed_99",
+      0,
+      {
+        "net_drift_m": 3.8,
+        "path_len_m": 29.5,
+        "heading_drift_deg": 0.0,
+        "max_alt_m": 0.0,
+        "end_alt_m": 0.0,
+        "max_hs_mps": 0.0,
+        "end_vz_mps": 0.0,
+        "end_hs_mps": 0.0,
+        "duration_s": 20.0,
+        "position_source": "truth"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "file": "rl_train\\results\\jsbsim_ppo_waypoint_trajectory.json",
+  "task": "waypoint",
+  "verdict": "PASS",
+  "n_total": 15,
+  "n_success": 15,
+  "replayable": [
+    [
+      "seed_42",
+      1,
+      {
+        "net_drift_m": 45.5,
+        "path_len_m": 45.6,
+        "heading_drift_deg": 112.4,
+        "max_alt_m": 18.5,
+        "end_alt_m": 15.8,
+        "max_hs_mps": 14.12,
+        "end_vz_mps": 0.12,
+        "end_hs_mps": 13.73,
+        "duration_s": 4.6,
+        "position_source": "dead_reckoning"
+      }
+    ],
+    [
+      "seed_42",
+      2,
+      {
+        "net_drift_m": 44.4,
+        "path_len_m": 44.7,
+        "heading_drift_deg": 116.1,
+        "max_alt_m": 20.8,
+        "end_alt_m": 20.6,
+        "max_hs_mps": 10.7,
+        "end_vz_mps": -0.76,
+        "end_hs_mps": 6.95,
+        "duration_s": 5.2,
+        "position_source": "dead_reckoning"
+      }
+    ],
+    [
+      "seed_99",
+      2,
+      {
+        "net_drift_m": 45.9,
+        "path_len_m": 54.4,
+        "heading_drift_deg": 33.3,
+        "max_alt_m": 20.8,
+        "end_alt_m": 8.9,
+        "max_hs_mps": 19.6,
+        "end_vz_mps": -3.36,
+        "end_hs_mps": 18.75,
+        "duration_s": 5.6,
+        "position_source": "dead_reckoning"
+      }
+    ]
+  ]
+}

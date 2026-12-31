@@ -1,0 +1,8 @@
+{
+  "file": "rl_train\\results\\jsbsim_ppo_yaw_g5verify_trajectory.json",
+  "task": "yaw",
+  "verdict": "FAIL(quality)",
+  "n_total": 15,
+  "n_success": 14,
+  "replayable": []
+}

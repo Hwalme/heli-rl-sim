@@ -1,0 +1,8 @@
+{
+  "file": "rl_train\\results\\jsbsim_ppo_takeoff_fg_v20260830T072738_trajectory.json",
+  "task": "takeoff_fg",
+  "verdict": "FAIL(quality)",
+  "n_total": 15,
+  "n_success": 12,
+  "replayable": []
+}

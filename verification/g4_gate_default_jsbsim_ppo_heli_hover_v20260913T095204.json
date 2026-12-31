@@ -1,0 +1,41 @@
+{
+  "file": "rl_train\\results\\jsbsim_ppo_heli_hover_v20260913T095204_trajectory.json",
+  "task": "default",
+  "verdict": "PASS",
+  "n_total": 15,
+  "n_success": 2,
+  "replayable": [
+    [
+      "seed_0",
+      1,
+      {
+        "net_drift_m": 5.8,
+        "path_len_m": 83.5,
+        "heading_drift_deg": 0.0,
+        "max_alt_m": 0.0,
+        "end_alt_m": 0.0,
+        "max_hs_mps": 0.0,
+        "end_vz_mps": 0.0,
+        "end_hs_mps": 0.0,
+        "duration_s": 20.0,
+        "position_source": "truth"
+      }
+    ],
+    [
+      "seed_99",
+      2,
+      {
+        "net_drift_m": 5.8,
+        "path_len_m": 82.7,
+        "heading_drift_deg": 0.0,
+        "max_alt_m": 0.0,
+        "end_alt_m": 0.0,
+        "max_hs_mps": 0.0,
+        "end_vz_mps": 0.0,
+        "end_hs_mps": 0.0,
+        "duration_s": 20.0,
+        "position_source": "truth"
+      }
+    ]
+  ]
+}

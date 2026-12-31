@@ -1,0 +1,105 @@
+{
+  "file": "rl_train\\results\\jsbsim_ppo_takeoff_hard_trajectory.json",
+  "task": "takeoff_hard",
+  "verdict": "PASS",
+  "n_total": 15,
+  "n_success": 15,
+  "replayable": [
+    [
+      "seed_42",
+      0,
+      {
+        "net_drift_m": 11.6,
+        "path_len_m": 11.6,
+        "heading_drift_deg": 26.9,
+        "max_alt_m": 19.3,
+        "end_alt_m": 19.3,
+        "max_hs_mps": 2.97,
+        "end_vz_mps": 1.54,
+        "end_hs_mps": 2.75,
+        "duration_s": 6.6,
+        "position_source": "dead_reckoning"
+      }
+    ],
+    [
+      "seed_123",
+      0,
+      {
+        "net_drift_m": 12.3,
+        "path_len_m": 12.4,
+        "heading_drift_deg": 28.5,
+        "max_alt_m": 19.3,
+        "end_alt_m": 19.3,
+        "max_hs_mps": 3.11,
+        "end_vz_mps": 1.86,
+        "end_hs_mps": 2.62,
+        "duration_s": 6.7,
+        "position_source": "dead_reckoning"
+      }
+    ],
+    [
+      "seed_7",
+      0,
+      {
+        "net_drift_m": 12.3,
+        "path_len_m": 12.3,
+        "heading_drift_deg": 28.1,
+        "max_alt_m": 19.3,
+        "end_alt_m": 19.3,
+        "max_hs_mps": 3.12,
+        "end_vz_mps": 2.1,
+        "end_hs_mps": 2.98,
+        "duration_s": 6.6,
+        "position_source": "dead_reckoning"
+      }
+    ],
+    [
+      "seed_0",
+      0,
+      {
+        "net_drift_m": 11.6,
+        "path_len_m": 11.8,
+        "heading_drift_deg": 9.9,
+        "max_alt_m": 19.3,
+        "end_alt_m": 19.3,
+        "max_hs_mps": 3.22,
+        "end_vz_mps": 2.19,
+        "end_hs_mps": 3.22,
+        "duration_s": 6.3,
+        "position_source": "dead_reckoning"
+      }
+    ],
+    [
+      "seed_0",
+      1,
+      {
+        "net_drift_m": 16.6,
+        "path_len_m": 16.8,
+        "heading_drift_deg": 8.1,
+        "max_alt_m": 19.3,
+        "end_alt_m": 19.3,
+        "max_hs_mps": 3.6,
+        "end_vz_mps": 1.66,
+        "end_hs_mps": 3.38,
+        "duration_s": 6.8,
+        "position_source": "dead_reckoning"
+      }
+    ],
+    [
+      "seed_99",
+      0,
+      {
+        "net_drift_m": 12.1,
+        "path_len_m": 12.3,
+        "heading_drift_deg": 11.2,
+        "max_alt_m": 19.3,
+        "end_alt_m": 19.3,
+        "max_hs_mps": 3.3,
+        "end_vz_mps": 1.79,
+        "end_hs_mps": 3.21,
+        "duration_s": 6.4,
+        "position_source": "dead_reckoning"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "file": "rl_train\\results\\jsbsim_ppo_landing_trajectory.json",
+  "task": "landing",
+  "verdict": "FAIL(no-success)",
+  "n_total": 9,
+  "n_success": 0,
+  "replayable": []
+}
